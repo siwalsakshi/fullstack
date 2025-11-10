@@ -1,0 +1,22 @@
+#book {
+  display: flex;
+  flex-direction: row; /* makes them horizontal */
+  justify-content: center; /* centers them */
+  align-items: flex-start; /* aligns from the top */
+  gap: 30px; /* adds space between books */
+  flex-wrap: wrap; /* optional: wraps if screen is smaller */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+#adi {
+  margin-top: 80px; /* add space so books don't hide behind navbar */
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}

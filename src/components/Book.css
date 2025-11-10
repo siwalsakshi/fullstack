@@ -1,0 +1,23 @@
+.book-container {
+  display: flex;
+  justify-content: center; /* centers all books horizontally */
+  align-items: flex-start; /* aligns them at the top */
+  gap: 20px; /* space between boxes */
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+  margin-top: 50px;
+}
+
+.book-box {
+  width: 200px;
+  background-color:aqua;
+  border: 4px solid black;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+}
+.book-box img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
